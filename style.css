@@ -1,8 +1,9 @@
 /* Copperseed brand tokens — extracted from copperseed cv.svg (E:\Documents) */
 :root {
-  --red: #b82b25;        /* brand primary */
-  --red-bright: #d53326; /* accent red */
-  --plum: #41143e;       /* secondary accent */
+  --copper: #d25830;     /* logo copper — accents, favicon */
+  --copper-dark: #b04420; /* AA-safe copper for text and hero (white 5.3:1) */
+  --logo-grey: #808285;  /* logo grey */
+  --charcoal: #2e3033;   /* footer / dark accent */
   --ink: #231f20;        /* near-black */
   --grey: #414142;       /* dark grey */
   --grey-mid: #b2b2b2;
@@ -46,23 +47,15 @@ main { flex: 1 0 auto; }
 .site-header { border-bottom: 2px solid var(--ink); padding: 1.1rem 0; }
 .site-header .container {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.5rem;
 }
 
-/* Brace logotype: { copperseed } — motif from the CV header */
-.brand {
-  font-family: var(--serif);
-  font-size: 1.35rem;
-  color: var(--ink);
-  text-decoration: none;
-  letter-spacing: 0.02em;
-  white-space: nowrap;
-}
-.brand .brace { color: var(--red); font-weight: 600; padding: 0 0.18em; }
-.brand .word { color: var(--ink); }
+/* Logo image */
+.brand { display: inline-flex; align-items: center; line-height: 0; }
+.brand img { height: 36px; width: auto; display: block; }
 
 nav a {
   color: var(--grey);
@@ -71,11 +64,11 @@ nav a {
   font-size: 0.95rem;
   letter-spacing: 0.03em;
 }
-nav a:hover, nav a[aria-current="page"] { color: var(--red); }
+nav a:hover, nav a[aria-current="page"] { color: var(--copper-dark); }
 
 /* Hero */
 .hero {
-  background: var(--red);
+  background: var(--copper-dark);
   color: #fff;
   padding: 4.5rem 0;
 }
@@ -106,7 +99,7 @@ nav a:hover, nav a[aria-current="page"] { color: var(--red); }
   font-size: 0.8rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  background: var(--plum);
+  background: var(--charcoal);
   color: #fff;
   padding: 0.25rem 0.7rem;
   border-radius: 2px;
@@ -116,7 +109,7 @@ nav a:hover, nav a[aria-current="page"] { color: var(--red); }
   display: inline-block;
   margin-top: 1.5rem;
   background: var(--paper);
-  color: var(--red);
+  color: var(--copper-dark);
   padding: 0.65rem 1.4rem;
   border-radius: 2px;
   text-decoration: none;
@@ -130,7 +123,7 @@ nav a:hover, nav a[aria-current="page"] { color: var(--red); }
 .section + .section { border-top: 1px solid var(--grey-light); }
 .section h2 {
   font-family: var(--serif);
-  color: var(--red);
+  color: var(--copper-dark);
   font-size: 1.5rem;
   margin-bottom: 0.6rem;
   letter-spacing: 0.04em;
@@ -139,7 +132,7 @@ nav a:hover, nav a[aria-current="page"] { color: var(--red); }
 
 /* Footer */
 .site-footer {
-  background: var(--plum);
+  background: var(--charcoal);
   color: #fff;
   padding: 1.4rem 0;
   font-size: 0.9rem;
