@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://copperseed.co.id/sitemap.xml
